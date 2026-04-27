@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Verb Quizzes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>English Verb Practice Quizzes</h1>
+        
+        <div id="quiz-selection-area">
+            <p class="instructions">Choose a quiz type to begin:</p>
+            <button onclick="startQuiz('verbNoun')" class="selection-button">Start Verb & Noun Quiz</button>
+            <button onclick="startQuiz('irregularVerbs')" class="selection-button">Start Irregular Verbs Quiz</button>
+        </div>
+
+        <div id="quiz-game-area" style="display: none;">
+            <p id="question"></p>
+            <input type="text" id="answerInput" placeholder="Your answer here">
+            <button onclick="checkAnswer()">Submit Answer</button>
+            <p id="feedback"></p>
+            <p id="score">Score: 0 / 0</p>
+            <button onclick="goToSelectionScreen()" class="restart-button">Back to Quiz Selection</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
